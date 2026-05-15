@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.pokemon-card {
+    background-color: white;
+    width: 320px;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    text-align: center;
+}
+
+.pokemon-image {
+    width: 100%;
+    max-width: 220px;
+
+    border-radius: 15px;
+
+    margin-bottom: 15px;
+}
+
+.pokemon-info {
+    background-color: #fff3b0;
+
+    padding: 15px;
+
+    border-radius: 15px;
+}
+
+.pokemon-name {
+    font-size: 30px;
+
+    color: #ffcc00;
+
+    margin-bottom: 10px;
+}
+
+.pokemon-type {
+    display: inline-block;
+
+    background-color: orange;
+
+    color: white;
+
+    padding: 5px 10px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+}
+
+.pokemon-description {
+    font-size: 14px;
+
+    color: gray;
+
+    margin-top: 10px;
+
+    line-height: 1.5;
+}
